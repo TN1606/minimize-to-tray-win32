@@ -1,0 +1,11 @@
+# Unrelated tools & patches in E:\Optimized
+opencode-close-to-tray/
+windhawk/
+antigravity-*.md
+*.mp4
+*.mp4.part
+
+# Compiled binaries & OS junk
+*.exe
+desktop.ini
+Thumbs.db
